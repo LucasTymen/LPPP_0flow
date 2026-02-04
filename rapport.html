@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rapport — société, stratégie, SEO</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root { --lp-bg: #0a0a0f; --lp-text: #e8e8ed; --lp-heading: #fff; --lp-muted: #9898a8; --lp-primary: #6366f1; }
+        * { box-sizing: border-box; }
+        body { font-family: 'Inter', system-ui, sans-serif; margin: 0; min-height: 100vh; background: var(--lp-bg); color: var(--lp-text); line-height: 1.65; padding: clamp(2rem, 5vw, 4rem); max-width: 900px; margin: 0 auto; }
+        a { color: var(--lp-primary); }
+        h1, h2, h3 { color: var(--lp-heading); }
+        table { border-collapse: collapse; width: 100%; margin: 1rem 0; }
+        th, td { border: 1px solid rgba(255,255,255,0.15); padding: 0.5rem 0.75rem; text-align: left; }
+        th { background: rgba(99, 102, 241, 0.2); }
+        blockquote { border-left: 4px solid var(--lp-primary); margin: 1rem 0; padding-left: 1rem; color: var(--lp-muted); }
+        .back-link { display: inline-block; margin-bottom: 2rem; color: var(--lp-primary); text-decoration: none; }
+        .back-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <a href="index.html" class="back-link">← Retour à la proposition</a>
+    <div class="rapport-body">
+<h1>Présentation — Lucas Tymen x 0Flow</h1>
+<p><strong>Contact</strong> : Samson Fedida — 0Flow (Workflow Automation &amp; Cybersécurité).<br />
+<strong>Objectif</strong> : Une page pour me présenter et partager le diagnostic (dont SEO) applicable à votre contexte.</p>
+<p>Je suis <strong>Growth Engineer</strong> : automatisation des processus (Python, n8n, Make, Flowise), pipelines de données et connecteurs sur mesure. J’ai préparé ce rapport pour cadrer notre échange — contexte marché (SWOT, PESTEL, Porter, concurrence) et <strong>analyse SEO</strong> avec estimation du manque à gagner. Tout est actionnable : pas de théorie, des priorités et un plan pour la technique et le contenu.</p>
+<hr />
+<h1>Résumé SEO — 0Flaw</h1>
+<p>À partir des données de votre site (secteur cybersécurité / formation B2B), voici la synthèse :</p>
+<table>
+<thead>
+<tr>
+<th>Indicateur</th>
+<th>Valeur</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Manque à gagner SEO estimé (annuel)</strong></td>
+<td><strong>~30 000 €</strong></td>
+</tr>
+<tr>
+<td><strong>Manque à gagner (mensuel)</strong></td>
+<td>~2 500 €</td>
+</tr>
+<tr>
+<td><strong>Problèmes principaux</strong></td>
+<td>23 pages non indexables, 155 pages sans Referrer-Policy, H1 manquants, titres dupliqués, canoniques absentes</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Actions prioritaires</strong> : débloquer l’indexabilité des 23 pages, mettre en place Referrer-Policy (signal sécurité), corriger H1 et titres dupliqués, ajouter les canoniques.</p>
+<p>👉 <strong>Pour le détail des problèmes, hypothèses, priorisation et plan d’action dev/rédacteurs</strong>, voir <strong><a href="#analyse-seo-complete">Analyse SEO complète</a></strong> ci-dessous.</p>
+<hr />
+<h2 id="analyse-seo-complete">Analyse SEO complète</h2>
+
+<p><em>Source : étude SEO 0Flaw — problèmes et manque à gagner. Contexte : société de cybersécurité et de formation (B2B).</em></p>
+<h2>1. Échantillon des problèmes SEO identifiés</h2>
+<table>
+<thead>
+<tr>
+<th>Catégorie</th>
+<th>Volume</th>
+<th>Détail / Exemple</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Codes 4xx</strong></td>
+<td>1 page</td>
+<td>Lien cassé vers une ressource e-mail protection (404).</td>
+</tr>
+<tr>
+<td><strong>Balises H1 manquantes</strong></td>
+<td>3 pages</td>
+<td>Pages importantes sans H1 → mauvaise hiérarchisation du contenu.</td>
+</tr>
+<tr>
+<td><strong>Pages non indexables</strong></td>
+<td>23 pages</td>
+<td>Marquées « Non indexable » → absence des résultats de recherche.</td>
+</tr>
+<tr>
+<td><strong>Problèmes divers</strong></td>
+<td>24 occurrences</td>
+<td>Performances, balises manquantes, duplications.</td>
+</tr>
+<tr>
+<td><strong>Referrer-Policy manquante</strong></td>
+<td>155 pages</td>
+<td>En-tête Referrer-Policy non configuré → signal sécurité faible.</td>
+</tr>
+<tr>
+<td><strong>Temps de réponse</strong></td>
+<td>Plusieurs pages</td>
+<td>Réponse en plusieurs secondes → risque rebond et dégradation Core Web Vitals.</td>
+</tr>
+<tr>
+<td><strong>Titres de page en doublon</strong></td>
+<td>Plusieurs pages</td>
+<td>Même <code>&lt;title&gt;</code> sur plusieurs URLs → dilution SEO et confusion.</td>
+</tr>
+<tr>
+<td><strong>URLs sans canonique</strong></td>
+<td>Plusieurs pages</td>
+<td>Absence de balise canonique → risque contenu dupliqué.</td>
+</tr>
+</tbody>
+</table>
+<h2>2. Hypothèses pour l’estimation (cybersécurité / formation B2B)</h2>
+<table>
+<thead>
+<tr>
+<th>Paramètre</th>
+<th>Valeur</th>
+<th>Commentaire</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Taux de conversion moyen</strong></td>
+<td>~2,2 %</td>
+<td>Moyenne B2B services techniques (démo, devis, inscription formation).</td>
+</tr>
+<tr>
+<td><strong>Valeur moyenne par conversion</strong></td>
+<td>~250 €</td>
+<td>Prudent ; formations et audits cyber peuvent monter bien plus.</td>
+</tr>
+<tr>
+<td><strong>CTR organique (top 10)</strong></td>
+<td>~2 % par page</td>
+<td>Si indexée mais mal optimisée.</td>
+</tr>
+</tbody>
+</table>
+<h2>3. Estimation du manque à gagner SEO</h2>
+<table>
+<thead>
+<tr>
+<th>Problème</th>
+<th>Pages concernées (est.)</th>
+<th>Visites perdues / mois</th>
+<th>Conversions perdues / mois</th>
+<th>Manque à gagner / mois</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Pages non indexables</td>
+<td>23</td>
+<td>~230</td>
+<td>~5</td>
+<td>~1 250 €</td>
+</tr>
+<tr>
+<td>H1 manquant (mauvais CTR)</td>
+<td>3</td>
+<td>~60</td>
+<td>~1</td>
+<td>~250 €</td>
+</tr>
+<tr>
+<td>Titres dupliqués</td>
+<td>5</td>
+<td>~100</td>
+<td>~2</td>
+<td>~500 €</td>
+</tr>
+<tr>
+<td>Liens cassés (4xx)</td>
+<td>1</td>
+<td>~10</td>
+<td>&lt;1</td>
+<td>~50 €</td>
+</tr>
+<tr>
+<td>Absence de canonical</td>
+<td>6</td>
+<td>~90</td>
+<td>~2</td>
+<td>~500 €</td>
+</tr>
+<tr>
+<td><strong>Total mensuel estimé</strong></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><strong>~2 500 €</strong></td>
+</tr>
+<tr>
+<td><strong>Total annuel</strong></td>
+<td>—</td>
+<td>—</td>
+<td>—</td>
+<td><strong>~30 000 €</strong></td>
+</tr>
+</tbody>
+</table>
+<h2>4. Priorisation des actions</h2>
+<ol>
+<li><strong>Indexabilité</strong> — Débloquer les 23 pages non indexables. Impact maximal sur le trafic et les conversions.</li>
+<li><strong>Sécurité et confiance</strong> — Mettre en place Referrer-Policy sur l’ensemble des pages (155). Signal fort pour le secteur cybersécurité.</li>
+<li><strong>Contenu et structure</strong> — Corriger les H1 manquants (3) et les titres dupliqués ; ajouter les canoniques.</li>
+<li><strong>Technique</strong> — Corriger le lien 4xx ; réduire les temps de réponse (performance).</li>
+<li><strong>Problèmes divers</strong> — Traiter les 24 occurrences selon audit détaillé page par page.</li>
+</ol>
+<h2>5. Export tâches SEO (développeurs / rédacteurs)</h2>
+<p><strong>Développeurs</strong> : P0 indexabilité + Referrer-Policy ; P1 lien 4xx + canoniques ; P2 H1 + titres uniques + performance.</p>
+<p><strong>Rédacteurs</strong> : P1 titres et H1 différenciés ; P2 contenu des pages désormais indexables.</p>
+<hr />
+<p><em>Rapport généré pour la prospection 0Flow (Samson Fedida). Dernière mise à jour : 2026-01-30.</em></p>
+    </div>
+</body>
+</html>
